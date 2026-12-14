@@ -1056,7 +1056,7 @@ Ao terminar de editar sua geohistória, clique em "publicar", no canto direito s
 
 > **Publicação na instância Preview**: Um aspecto importante do sistema de publicação da Documental é que, quando você clica para Publicar a alteração realizada na sua página pela primeira vez, a Documental irá automaticamente direcionar a publicação da alteração para uma **instância de Preview**. Significa que a sua página será publicada num endereço do GitHub específico, criado para que você visualize, compartilhe o link específico da instância de Preview com colegas de trabalho, e aprove as alterações feitas na página antes de publicar no endereço oficial. Pode notar quando seguir os passos da Publicação, que o aplicativo da Documental irá selecionar a "branch" de destino como a de Preview. 
 
-O formato do endereço da sua página do Github Pages será por default algo como <seu_usuário>.[github.io/](http://github.io/)<seu_repositório> . Feita a sua primeira publicação na instância de Preview, sua história será publicada online através de um endereço específico, que insere um campo novo nessa URL, tornando-se algo como: <seu_usuário>.[github.io/](http://github.io/)<preview></><seu_repositório> . Você pode ver um exemplo do endereço da instância de preview abaixo: 
+O formato do endereço da sua página do Github Pages será por default algo como: seu_usuário.[github.io/](http://github.io/)seu_repositório . Feita a sua primeira publicação na instância de Preview, sua história será publicada online através de um endereço específico, que insere um campo novo nessa URL, tornando-se algo como: seu_usuário.[github.io/](http://github.io/)preview/seu_repositório . Você pode ver um exemplo do endereço da instância de preview abaixo: 
 
 ![](images/image70.png)
 
